@@ -13,14 +13,14 @@ Bad ones:
 
 ## IPRoyal
 
-### Download:
+### Download
 https://github.com/IPRoyal/pawns-cli/blob/main/readme.md
 
-### Start once:
+### Start once
 ```sh
 /home/dietpi/IPRoyal -email=email -password=password -device-name=DietPi -accept-tos
 ```
-### Start as service:
+### Setup as service
 
 IPRoyal.service file:
 `sudo nano /etc/systemd/system/IPRoyal.service`
