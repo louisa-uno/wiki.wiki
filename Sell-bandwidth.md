@@ -1,15 +1,44 @@
-Good ones:
-- [Honeygain](https://dashboard.honeygain.com/)
-- [IPRoyal](https://pawns.iproyal.com/)
-- [Peer2Profit](https://peer2profit.com/dashboard)
-- [PacketStream](https://packetstream.io/dashboard)
-- [EarnApp](https://earnapp.com/dashboard)
-- [Income Spider](https://income.spider.dev/dashboard)
+# Services
+## Good ones
+* [Honeygain](https://dashboard.honeygain.com/)
+* [IPRoyal](https://pawns.iproyal.com/)
+* [Peer2Profit](https://peer2profit.com/dashboard)
+* [PacketStream](https://packetstream.io/dashboard)
+* [EarnApp](https://earnapp.com/dashboard)
+* [Income Spider](https://income.spider.dev/dashboard)
 
-Bad ones:
-- [Nanowire](https://nanowire.com/)
+## Bad ones
+* [Nanowire](https://nanowire.com/)
 
 # Installation & Scripts:
+
+## Honeygain
+
+### Start once
+```sh
+docker run honeygain/honeygain -tou-accept -email email -pass password -device name_of_device
+```
+
+### Setup as docker compose
+ 
+docker-compose.yml file:
+`nano docker-compose.yml`
+```Dockerfile
+version: '3.7'
+services:
+  honeygain:
+    container_name: honeygain
+    image: honeygain/honeygain
+    command: -tou-accept -email email -pass password -device name_of_device
+    restart: always
+    deploy:
+      replicas: 1
+      restart_policy:
+        condition: on-failure
+        max_attempts: 0
+```
+* Start `sudo docker-compose up -d`
+* Stop `sudo docker-compose down`
 
 ## IPRoyal
 
