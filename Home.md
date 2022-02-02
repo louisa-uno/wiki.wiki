@@ -1,1 +1,1 @@
-Welcome to the scripts wiki!
+A little wiki with some setup scripts
