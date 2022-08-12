@@ -6,6 +6,7 @@
 * [PacketStream](https://packetstream.io/dashboard)
 * [EarnApp](https://earnapp.com/dashboard)
 * [Income Spider](https://income.spider.dev/dashboard)
+* [Proxyrack](https://peer.proxyrack.com/dashboard)
 
 ## Bad ones
 * [Nanowire](https://nanowire.com/)
