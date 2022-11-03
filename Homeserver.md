@@ -21,11 +21,10 @@ docker service create \
 # Adguard Home
 https://adguard.louis45.de
 ```
-docker pull vaultwarden/server:latest
 docker run --name adguardhome --restart unless-stopped -v /opt/AdGuardHome/work:/opt/adguardhome/work -v /opt/AdGuardHome/conf:/opt/adguardhome/conf -p 53:53/tcp -p 53:53/udp -p 67:67/udp -p 68:68/udp -p 280:80/tcp -p 2443:443/tcp -p 2443:443/udp -p 23000:3000/tcp -p 853:853/tcp -p 784:784/udp -p 853:853/udp -p 8853:8853/udp -p 5443:5443/tcp -p 5443:5443/udp -d adguard/adguardhome
 ```
 # Bitwarden/Vaultwarden
 https://bitwarden.louis45.de
 ```
-docker run -d --name bitwarden -v d /mnt/raid1/docker/volumes/vaultwarden-data:/data/ -p 480:80 vaultwarden/server:latest
+docker run -d --name bitwarden -v /mnt/raid1/docker/volumes/vaultwarden-data:/data/ -p 480:80 vaultwarden/server:latest
 ```
