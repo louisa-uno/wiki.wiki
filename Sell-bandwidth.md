@@ -4,7 +4,7 @@ All $/GB are based on a Munich residential IP address
 * [Honeygain](https://dashboard.honeygain.com/)
 * [Pawns.app](https://pawns.iproyal.com/) 20.9$/104GB
 * [Peer2Profit](https://dashboard.peer2profit.app/dashboard) 17.3$/22GB
-* [PacketStream](https://packetstream.io/dashboard)
+* [PacketStream](https://packetstream.io/dashboard) 4.8$/over10GB
 * [EarnApp](https://earnapp.com/dashboard)
 * [Income Spider](https://income.spider.dev/dashboard)
 * [Proxyrack](https://peer.proxyrack.com/dashboard)
