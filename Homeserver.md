@@ -59,3 +59,17 @@ docker run -d \
 --restart=unless-stopped \
 jellyfin/jellyfin
 ```
+# Uptime Kuma
+https://uptime-kuma.louis45.de http://192.168.178.188:3001
+```yaml
+version: '3.3'
+services:
+  uptime-kuma:
+    image: louislam/uptime-kuma:1
+    container_name: uptime-kuma
+    volumes:
+      - /mnt/raid1/docker/volumes/uptime-kuma-data:/app/data
+    ports:
+      - 3001:3001
+    restart: always
+```
