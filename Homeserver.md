@@ -73,3 +73,19 @@ services:
       - 3001:3001
     restart: always
 ```
+# Dash.
+https://dash.louis45.de http://192.168.178.188:3301
+```yaml
+version: '3.6'
+services:
+  dashdot:
+    image: mauricenino/dashdot
+    container_name: flame
+    volumes:
+      - /:/mnt/host:ro
+    ports:
+      - 3301:3001
+    restart: unless-stopped
+    privileged: true
+  
+```
