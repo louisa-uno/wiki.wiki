@@ -46,8 +46,7 @@ services:
     restart: unless-stopped
 ```
 # Jellyfin
-https://jellyfin.louis45.de
-http://192.168.178.188:8096
+https://jellyfin.louis45.de http://192.168.178.188:8096
 ```
 docker run -d \
 --name jellyfin \
