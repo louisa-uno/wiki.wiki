@@ -28,3 +28,20 @@ https://bitwarden.louis45.de
 ```
 docker run -d --name bitwarden -v /mnt/raid1/docker/volumes/vaultwarden-data:/data/ -p 480:80 vaultwarden/server:latest
 ```
+# Flame
+https://flame.louis45.de
+```
+version: '3.6'
+services:
+  flame:
+    image: pawelmalak/flame
+    container_name: flame
+    volumes:
+      - /mnt/raid1/docker/volumes/flame-data:/app/data
+      - /var/run/docker.sock:/var/run/docker.sock
+    ports:
+      - 5005:5005
+    environment:
+      - PASSWORD=8t7rksNBgWQjPXmRg7vML3Ww6ubHwH28
+    restart: unless-stopped
+```
