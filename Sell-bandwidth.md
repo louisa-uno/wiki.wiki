@@ -1,8 +1,8 @@
 # Services
 ## Good ones
 * [Honeygain](https://dashboard.honeygain.com/)
-* [IPRoyal](https://pawns.iproyal.com/)
-* [Peer2Profit](https://dashboard.peer2profit.app/dashboard)
+* [Pawns.app](https://pawns.iproyal.com/) 20.9$/104GB
+* [Peer2Profit](https://dashboard.peer2profit.app/dashboard) 17.3$/22GB
 * [PacketStream](https://packetstream.io/dashboard)
 * [EarnApp](https://earnapp.com/dashboard)
 * [Income Spider](https://income.spider.dev/dashboard)
