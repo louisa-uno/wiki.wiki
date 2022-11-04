@@ -30,7 +30,7 @@ docker run -d --name bitwarden -v /mnt/raid1/docker/volumes/vaultwarden-data:/da
 ```
 # Flame
 https://flame.louis45.de
-```
+```yaml
 version: '3.6'
 services:
   flame:
