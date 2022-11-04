@@ -1,6 +1,6 @@
 # Services
 ## Good ones
-All $/GB based on a Munich residential IP address
+All $/GB are based on a Munich residential IP address
 * [Honeygain](https://dashboard.honeygain.com/)
 * [Pawns.app](https://pawns.iproyal.com/) 20.9$/104GB
 * [Peer2Profit](https://dashboard.peer2profit.app/dashboard) 17.3$/22GB
