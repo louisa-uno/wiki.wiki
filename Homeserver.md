@@ -25,8 +25,16 @@ docker run --name adguardhome --restart unless-stopped -v /opt/AdGuardHome/work:
 ```
 # Bitwarden/Vaultwarden
 https://bitwarden.louis45.de
-```
-docker run -d --name bitwarden -v /mnt/raid1/docker/volumes/vaultwarden-data:/data/ -p 480:80 vaultwarden/server:latest
+```yaml
+version: '3.7'
+services:
+  vaultwarden:
+    image: vaultwarden/server:latest
+    volumes:
+      - /mnt/raid1/docker/volumes/vaultwarden-data:/data/
+    restart: always
+    ports:
+      - 480:80
 ```
 # Flame
 https://flame.louis45.de
