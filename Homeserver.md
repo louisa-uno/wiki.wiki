@@ -143,6 +143,8 @@ services:
     restart: unless-stopped
     environment:
       DOZZLE_LEVEL: trace
+      DOZZLE_USERNAME: admin
+      DOZZLE_PASSWORD: !!!CENSORED!!!
     healthcheck:
       test: [ "CMD", "/dozzle", "healthcheck" ]
       interval: 3s
