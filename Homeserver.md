@@ -141,4 +141,12 @@ services:
     ports:
       - 48080:8080
     restart: unless-stopped
+    environment:
+      DOZZLE_LEVEL: trace
+    healthcheck:
+      test: [ "CMD", "/dozzle", "healthcheck" ]
+      interval: 3s
+      timeout: 30s
+      retries: 5
+      start_period: 30s
 ```
