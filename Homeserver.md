@@ -42,7 +42,7 @@ services:
     ports:
       - 5005:5005
     environment:
-      - PASSWORD=8t7rksNBgWQjPXmRg7vML3Ww6ubHwH28
+      - PASSWORD=!!!CENSORED!!!
     restart: unless-stopped
 ```
 # Jellyfin
