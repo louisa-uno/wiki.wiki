@@ -155,7 +155,7 @@ services:
       - 58080:80
 ```
 # [Dozzle](https://github.com/amir20/dozzle)
-http://192.168.178.188:48080
+https://dozzle.louis45.de http://192.168.178.188:48080
 ```yaml
 version: '3.7'
 services:
