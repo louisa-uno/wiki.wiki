@@ -37,9 +37,9 @@ services:
       - 480:80
 ```
 # Flame
-https://flame.louis45.de
+https://flame.louis45.de http://192.168.178.188:5005
 ```yaml
-version: '3.6'
+version: '3.7'
 services:
   flame:
     image: pawelmalak/flame
@@ -70,7 +70,7 @@ jellyfin/jellyfin
 # Uptime Kuma
 https://uptime-kuma.louis45.de http://192.168.178.188:3001
 ```yaml
-version: '3.3'
+version: '3.7'
 services:
   uptime-kuma:
     image: louislam/uptime-kuma:1
@@ -84,11 +84,10 @@ services:
 # [Dash.](https://github.com/MauriceNino/dashdot)
 https://dashdot.louis45.de http://192.168.178.188:3301
 ```yaml
-version: '3.6'
+version: '3.7'
 services:
   dashdot:
     image: mauricenino/dashdot
-    container_name: flame
     volumes:
       - /:/mnt/host:ro
     ports:
@@ -139,7 +138,7 @@ services:
 # [Dozzle](https://github.com/amir20/dozzle)
 http://192.168.178.188:48080
 ```yaml
-version: '3.6'
+version: '3.7'
 services:
   dashdot:
     image: amir20/dozzle
