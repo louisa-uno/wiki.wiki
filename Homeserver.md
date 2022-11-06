@@ -20,8 +20,27 @@ docker service create \
 ```
 # Adguard Home
 https://adguard.louis45.de http://192.168.178.188:280
-```
-docker run --name adguardhome --restart unless-stopped -v /opt/AdGuardHome/work:/opt/adguardhome/work -v /opt/AdGuardHome/conf:/opt/adguardhome/conf -p 53:53/tcp -p 53:53/udp -p 67:67/udp -p 68:68/udp -p 280:80/tcp -p 2443:443/tcp -p 2443:443/udp -p 23000:3000/tcp -p 853:853/tcp -p 784:784/udp -p 853:853/udp -p 8853:8853/udp -p 5443:5443/tcp -p 5443:5443/udp -d adguard/adguardhome
+```yaml
+version: '3.7'
+services:
+  adguardhome:
+    image: adguard/adguardhome:latest
+    volumes:
+      - /opt/AdGuardHome/work:/opt/adguardhome/work
+      - /opt/AdGuardHome/conf:/opt/adguardhome/conf
+    restart: always
+    ports:
+      - 53:53
+      - 67:67/udp
+      - 68:68/udp
+      - 280:80/tcp
+      - 2443:443
+      - 23000:3000/tcp
+      - 853:853/tcp
+      - 784:784/udp
+      - 853:853/udp
+      - 8853:8853/udp
+      - 5443:5443
 ```
 # Bitwarden/Vaultwarden
 https://bitwarden.louis45.de http://192.168.178.188:480
