@@ -128,3 +128,17 @@ services:
     ports:
       - 58080:80
 ```
+# [Dozzle](https://github.com/amir20/dozzle)
+http://192.168.178.188:48080
+```yaml
+version: '3.6'
+services:
+  dashdot:
+    image: amir20/dozzle
+    container_name: dozzle
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    ports:
+      - 48080:8080
+    restart: unless-stopped
+```
