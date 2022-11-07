@@ -272,7 +272,7 @@ services:
 ```yaml
 version: '3.7'
 services:
-  updater:
+  app:
     image: luois45/webshare-proxy_ip-updater:latest
     environment:
       - APIKEY="!!!CENSORED!!!"
