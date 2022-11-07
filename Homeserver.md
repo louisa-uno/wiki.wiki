@@ -268,3 +268,14 @@ services:
 	}
 }
 ```
+# [Webshare-Proxy-IP-Updater](https://github.com/Luois45/Webshare-Proxy-IP-Updater)
+```yaml
+version: '3.7'
+services:
+  updater:
+    image: luois45/webshare-proxy_ip-updater:latest
+    environment:
+      - APIKEY="!!!CENSORED!!!"
+      - DELAY="30"
+    restart: always
+```
