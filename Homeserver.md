@@ -275,7 +275,7 @@ services:
   app:
     image: luois45/webshare-proxy_ip-updater:latest
     environment:
-      - APIKEY="!!!CENSORED!!!"
-      - DELAY="30"
+      - APIKEY=!!!CENSORED!!!
+      - DELAY=30
     restart: always
 ```
