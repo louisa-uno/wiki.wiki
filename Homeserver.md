@@ -171,6 +171,7 @@ services:
       DOZZLE_LEVEL: trace
       DOZZLE_USERNAME: admin
       DOZZLE_PASSWORD: !!!CENSORED!!!
+      DOZZLE_NO_ANALYTICS: 1
     healthcheck:
       test: [ "CMD", "/dozzle", "healthcheck" ]
       interval: 3s
