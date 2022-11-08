@@ -30,8 +30,14 @@ services:
       - /opt/AdGuardHome/conf:/opt/adguardhome/conf
     restart: always
     ports:
-      - 53:53/tcp
-      - 53:53/udp
+      - target: 53
+        published: 53
+        protocol: tcp
+        mode: host
+      - target: 53
+        published: 53
+        protocol: udp
+        mode: host
       - 67:67/udp
       - 68:68/udp
       - 280:80/tcp
@@ -44,6 +50,11 @@ services:
       - 8853:8853/udp
       - 5443:5443/tcp
       - 5443:5443/udp
+    networks:
+      - default
+networks:
+  default:
+    driver: overlay
 ```
 # Bitwarden/Vaultwarden
 https://bitwarden.louis45.de http://192.168.178.188:480
