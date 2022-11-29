@@ -313,3 +313,19 @@ services:
       - 6052:6052/tcp
       - 5353:5353/udp
 ```
+# Home Assistant
+http://192.168.178.188:8123
+```yaml
+version: '3.7'
+services:
+  homeassistant:
+    container_name: homeassistant
+    image: "ghcr.io/home-assistant/home-assistant:stable"
+    volumes:
+      - /mnt/raid1/docker/volumes/homeassistant-config:/config
+      - /etc/localtime:/etc/localtime:ro
+    restart: unless-stopped
+    privileged: true
+    ports:
+      - 8123:8123
+```
