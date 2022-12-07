@@ -329,3 +329,19 @@ services:
     ports:
       - 8123:8123
 ```
+# [nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager)
+https://nginx-proxy-manager.louis45.de http://192.168.178.188:81
+```yaml
+version: '3.7'
+services:
+  app:
+    image: 'jc21/nginx-proxy-manager:latest'
+    restart: unless-stopped
+    ports:
+      - '80:80'
+      - '81:81'
+      - '443:443'
+    volumes:
+      - /mnt/raid1/docker/volumes/nginx-proxy-manager-data:/data
+      - /mnt/raid1/docker/volumes/nginx-proxy-manager-letsencrypt:/etc/letsencrypt
+```
