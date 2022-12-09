@@ -110,6 +110,7 @@ services:
     container_name: uptime-kuma
     volumes:
       - /mnt/raid1/docker/volumes/uptime-kuma-data:/app/data
+      - /var/run/docker.sock:/var/run/docker.sock
     ports:
       - 3001:3001
     restart: always
