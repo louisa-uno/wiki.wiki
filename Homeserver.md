@@ -92,7 +92,7 @@ https://jellyfin.louis45.de http://192.168.178.188:8096
 docker run -d \
 --name jellyfin \
 -p 8096:8096/tcp \
--p 1900:1900/udp \
+-p 11900:1900/udp \
 -p 7359:7359/udp \
 -v /mnt/raid1/docker/volumes/jellyfin-config:/config \
 -v /mnt/raid1/docker/volumes/jellyfin-cache:/cache \
