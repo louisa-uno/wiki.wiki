@@ -19,7 +19,7 @@ docker service create \
   portainer/agent:2.16.0
 ```
 # Adguard Home
-https://adguard.louis45.de http://192.168.178.188:280
+https://adguard.louis45.de https://192.168.178.188:2443 http://192.168.178.188:280
 ```yaml
 version: '3.7'
 services:
