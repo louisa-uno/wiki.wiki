@@ -346,3 +346,58 @@ services:
       - /mnt/raid1/docker/volumes/nginx-proxy-manager-data:/data
       - /mnt/raid1/docker/volumes/nginx-proxy-manager-letsencrypt:/etc/letsencrypt
 ```
+# Torrents
+- Sonarr: http://192.168.178.188:8989
+- Jackett: http://192.168.178.188:9117
+- qBittorrent: http://192.168.178.188:8080
+```yaml
+version: "3.7"
+services:
+  sonarr:
+    image: lscr.io/linuxserver/sonarr:latest
+    container_name: sonarr
+    depends_on:
+      - jackett
+      - qbittorrent
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=Europe/Berlin
+    volumes:
+      - /mnt/raid1/docker/volumes/sonarr-config:/config
+      - /mnt/raid1/nextcloud/louis/files/Medien:/tv
+      - /mnt/raid1/nextcloud/louis/files/Downloads:/downloads
+    ports:
+      - 8989:8989
+    restart: unless-stopped
+  jackett:
+    image: lscr.io/linuxserver/jackett:latest
+    container_name: jackett
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=Europe/Berlin
+      - AUTO_UPDATE=true
+    volumes:
+      - /mnt/raid1/docker/volumes/jackett-config:/config
+      - /mnt/raid1/docker/volumes/jackett-downloads:/downloads
+    ports:
+      - 9117:9117
+    restart: unless-stopped
+  qbittorrent:
+    image: lscr.io/linuxserver/qbittorrent:latest
+    container_name: qbittorrent
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=Europe/Berlin
+      - WEBUI_PORT=8080
+    volumes:
+      - /mnt/raid1/docker/volumes/qbittorrent-config:/config
+      - /mnt/raid1/nextcloud/louis/files/Downloads:/downloads
+    ports:
+      - 8080:8080
+      - 6881:6881
+      - 6881:6881/udp
+    restart: unless-stopped
+```
