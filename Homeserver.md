@@ -348,20 +348,23 @@ services:
 ```
 # Torrents
 - Sonarr: http://192.168.178.188:8989
+- Radarr: http://192.168.178.188:7878
 - Jackett: http://192.168.178.188:9117
 - qBittorrent: http://192.168.178.188:8080
+- Jellyseerr: https://jellyseerr.louis45.de
 ```yaml
 version: "3.7"
 services:
   sonarr:
     image: lscr.io/linuxserver/sonarr:latest
     container_name: sonarr
+    user: 0:0
     depends_on:
       - jackett
       - qbittorrent
     environment:
-      - PUID=1000
-      - PGID=1000
+      - PUID=0
+      - PGID=0
       - TZ=Europe/Berlin
     volumes:
       - /mnt/raid1/docker/volumes/sonarr-config:/config
@@ -369,6 +372,24 @@ services:
       - /mnt/raid1/nextcloud/louis/files/Downloads:/downloads
     ports:
       - 8989:8989
+    restart: unless-stopped
+  radarr:
+    image: lscr.io/linuxserver/radarr:latest
+    container_name: radarr
+    user: 0:0
+    depends_on:
+      - jackett
+      - qbittorrent
+    environment:
+      - PUID=0
+      - PGID=0
+      - TZ=Europe/Berlin
+    volumes:
+      - /mnt/raid1/docker/volumes/radarr-config:/config
+      - /mnt/raid1/nextcloud/louis/files/Medien:/movies
+      - /mnt/raid1/nextcloud/louis/files/Downloads:/downloads
+    ports:
+      - 7878:7878
     restart: unless-stopped
   jackett:
     image: lscr.io/linuxserver/jackett:latest
@@ -399,5 +420,19 @@ services:
       - 8080:8080
       - 6881:6881
       - 6881:6881/udp
+    restart: unless-stopped
+  jellyseerr:
+    image: fallenbagel/jellyseerr:latest
+    container_name: jellyseerr
+    depends_on:
+      - sonarr
+      - radarr
+    environment:
+      - LOG_LEVEL=debug
+      - TZ=Europe/Berlin
+    ports:
+      - 5055:5055
+    volumes:
+      - /mnt/raid1/docker/volumes/jellyseerr-config:/app/config
     restart: unless-stopped
 ```
