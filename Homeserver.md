@@ -38,100 +38,14 @@ docker run -d \
 --restart=unless-stopped \
 jellyfin/jellyfin
 ```
-# Uptime Kuma
+# [Uptime Kuma](https://github.com/Luois45/wiki/blob/main/uptime-kuma.yml)
 https://uptime-kuma.louis45.de http://192.168.178.188:3001
-```yaml
-version: '3.7'
-services:
-  uptime-kuma:
-    image: louislam/uptime-kuma:1
-    container_name: uptime-kuma
-    volumes:
-      - /mnt/raid1/docker/volumes/uptime-kuma-data:/app/data
-      - /var/run/docker.sock:/var/run/docker.sock
-    ports:
-      - 3001:3001
-    restart: always
-```
-# Dash.
+# [Dash.](https://github.com/Luois45/wiki/blob/main/dashdot.yml)
 https://dashdot.louis45.de http://192.168.178.188:3301
-```yaml
-version: '3.7'
-services:
-  dashdot:
-    image: mauricenino/dashdot
-    volumes:
-      - /:/mnt/host:ro
-    ports:
-      - 3301:3001
-    restart: unless-stopped
-    privileged: true
-    environment:
-      - DASHDOT_SHOW_HOST=true
-      - DASHDOT_ENABLE_CPU_TEMPS=true
-      - DASHDOT_ENABLE_STORAGE_SPLIT_VIEW=true
-      - DASHDOT_USE_IMPERIAL=false
-      - DASHDOT_ACCEPT_OOKLA_EULA=true
-      - DASHDOT_USE_NETWORK_INTERFACE=enp6s0
-      - DASHDOT_FS_VIRTUAL_MOUNTS=/mnt/raid1
-```
-# VRC-Avatars
+# [VRC-Avatars](https://github.com/Luois45/wiki/blob/main/vrc-avatars.yml)
 https://phpmyadmin.louis45.de http://192.168.178.188:58080
-```yaml
-version: '3.7'
-services:
-  db:
-    image: mariadb
-    restart: always
-    environment:
-      MYSQL_ROOT_PASSWORD: !!!CENSORED!!!
-      MYSQL_DATABASE: vrc-avatars
-      MYSQL_TCP_PORT: 53306
-      MYSQL_UNIX_PORT: 53306
-    volumes:
-     - /mnt/raid1/docker/volumes/vrc-avatar-db-mysql:/var/lib/mysql
-    ports:
-      - 53306:53306
-  phpmyadmin:
-    image: phpmyadmin/phpmyadmin
-    container_name: phpmyadmin
-    depends_on:
-    - db
-    links:
-      - db
-    environment:
-    - PMA_HOST=192.168.178.188
-    - PMA_PORT=53306
-    - PMA_ARBITRARY= 1
-    restart: always
-    ports:
-      - 58080:80
-```
-# Dozzle
+# [Dozzle](https://github.com/Luois45/wiki/blob/main/dozzle.yml)
 https://dozzle.louis45.de http://192.168.178.188:48080
-```yaml
-version: '3.7'
-services:
-  dashdot:
-    image: amir20/dozzle
-    container_name: dozzle
-    volumes:
-      - /var/run/docker.sock:/var/run/docker.sock
-    ports:
-      - 48080:8080
-    restart: unless-stopped
-    environment:
-      DOZZLE_LEVEL: trace
-      DOZZLE_USERNAME: admin
-      DOZZLE_PASSWORD: !!!CENSORED!!!
-      DOZZLE_NO_ANALYTICS: 1
-    healthcheck:
-      test: [ "CMD", "/dozzle", "healthcheck" ]
-      interval: 3s
-      timeout: 30s
-      retries: 5
-      start_period: 30s
-```
 # DiscordShopBot
 http://192.168.178.188:13307
 ```yaml
