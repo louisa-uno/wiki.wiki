@@ -97,3 +97,4 @@ https://nginx-proxy-manager.louis45.de http://192.168.178.188:81
 - Jackett: http://192.168.178.188:9117
 - qBittorrent: http://192.168.178.188:8080
 - Jellyseerr: https://jellyseerr.louis45.de
+- Bazarr: http://192.168.178.188:6767
