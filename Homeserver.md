@@ -20,36 +20,10 @@ docker service create \
 ```
 # [Adguard Home](https://github.com/Luois45/wiki/blob/main/adguardhome.yml)
 https://adguard.louis45.de https://192.168.178.188:2443 http://192.168.178.188:280
-# Bitwarden/Vaultwarden
+# [Bitwarden/Vaultwarden](https://github.com/Luois45/wiki/blob/main/bitwarden.yml)
 https://bitwarden.louis45.de http://192.168.178.188:480
-```yaml
-version: '3.7'
-services:
-  vaultwarden:
-    image: vaultwarden/server:latest
-    volumes:
-      - /mnt/raid1/docker/volumes/vaultwarden-data:/data/
-    restart: always
-    ports:
-      - 480:80
-```
-# Flame
+# [Flame](https://github.com/Luois45/wiki/blob/main/flame.yml)
 https://flame.louis45.de http://192.168.178.188:5005
-```yaml
-version: '3.7'
-services:
-  flame:
-    image: pawelmalak/flame
-    container_name: flame
-    volumes:
-      - /mnt/raid1/docker/volumes/flame-data:/app/data
-      - /var/run/docker.sock:/var/run/docker.sock
-    ports:
-      - 5005:5005
-    environment:
-      - PASSWORD=!!!CENSORED!!!
-    restart: unless-stopped
-```
 # Jellyfin
 https://jellyfin.louis45.de http://192.168.178.188:8096
 ```
