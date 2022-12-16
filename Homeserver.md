@@ -18,44 +18,8 @@ docker service create \
   --mount type=bind,src=//var/lib/docker/volumes,dst=/var/lib/docker/volumes \
   portainer/agent:2.16.0
 ```
-# Adguard Home
+# [Adguard Home](https://github.com/Luois45/wiki/blob/main/adguardhome.yml)
 https://adguard.louis45.de https://192.168.178.188:2443 http://192.168.178.188:280
-```yaml
-version: '3.7'
-services:
-  adguardhome:
-    image: adguard/adguardhome:latest
-    volumes:
-      - /opt/AdGuardHome/work:/opt/adguardhome/work
-      - /opt/AdGuardHome/conf:/opt/adguardhome/conf
-    restart: always
-    ports:
-      - target: 53
-        published: 53
-        protocol: tcp
-        mode: host
-      - target: 53
-        published: 53
-        protocol: udp
-        mode: host
-      - 67:67/udp
-      - 68:68/udp
-      - 280:80/tcp
-      - 2443:443/tcp
-      - 2443:443/udp
-      - 23000:3000/tcp
-      - 853:853/tcp
-      - 784:784/udp
-      - 853:853/udp
-      - 8853:8853/udp
-      - 5443:5443/tcp
-      - 5443:5443/udp
-    networks:
-      - default
-networks:
-  default:
-    driver: overlay
-```
 # Bitwarden/Vaultwarden
 https://bitwarden.louis45.de http://192.168.178.188:480
 ```yaml
@@ -115,7 +79,7 @@ services:
       - 3001:3001
     restart: always
 ```
-# [Dash.](https://github.com/MauriceNino/dashdot)
+# Dash.
 https://dashdot.louis45.de http://192.168.178.188:3301
 ```yaml
 version: '3.7'
@@ -169,7 +133,7 @@ services:
     ports:
       - 58080:80
 ```
-# [Dozzle](https://github.com/amir20/dozzle)
+# Dozzle
 https://dozzle.louis45.de http://192.168.178.188:48080
 ```yaml
 version: '3.7'
@@ -194,7 +158,7 @@ services:
       retries: 5
       start_period: 30s
 ```
-# [DiscordShopBot](https://github.com/Luois45/DiscordShopBot)
+# DiscordShopBot
 http://192.168.178.188:13307
 ```yaml
 version: '3.7'
@@ -236,7 +200,7 @@ services:
     ports:
       - 13307:80
 ```
-# [Selenoid UI](https://github.com/aerokube/selenoid-ui)
+# Selenoid UI
 http://192.168.178.188:4445
 ```yaml
 version: '3.7'
@@ -284,7 +248,7 @@ services:
 	}
 }
 ```
-# [Webshare-Proxy-IP-Updater](https://github.com/Luois45/Webshare-Proxy-IP-Updater)
+# Webshare-Proxy-IP-Updater
 ```yaml
 version: '3.7'
 services:
@@ -330,7 +294,7 @@ services:
     ports:
       - 8123:8123
 ```
-# [nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager)
+# nginx-proxy-manager
 https://nginx-proxy-manager.louis45.de http://192.168.178.188:81
 ```yaml
 version: '3.7'
