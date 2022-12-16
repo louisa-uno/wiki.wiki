@@ -24,20 +24,8 @@ https://adguard.louis45.de https://192.168.178.188:2443 http://192.168.178.188:2
 https://bitwarden.louis45.de http://192.168.178.188:480
 # [Flame](https://github.com/Luois45/wiki/blob/main/flame.yml)
 https://flame.louis45.de http://192.168.178.188:5005
-# Jellyfin
+# [Jellyfin](https://github.com/Luois45/wiki/blob/main/jellyfin.sh)
 https://jellyfin.louis45.de http://192.168.178.188:8096
-```
-docker run -d \
---name jellyfin \
--p 8096:8096/tcp \
--p 11900:1900/udp \
--p 7359:7359/udp \
--v /mnt/raid1/docker/volumes/jellyfin-config:/config \
--v /mnt/raid1/docker/volumes/jellyfin-cache:/cache \
---mount type=bind,source=/mnt/raid1/nextcloud/louis/files/Medien,target=/media \
---restart=unless-stopped \
-jellyfin/jellyfin
-```
 # [Uptime Kuma](https://github.com/Luois45/wiki/blob/main/uptime-kuma.yml)
 https://uptime-kuma.louis45.de http://192.168.178.188:3001
 # [Dash.](https://github.com/Luois45/wiki/blob/main/dashdot.yml)
