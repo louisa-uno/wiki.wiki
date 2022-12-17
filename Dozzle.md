@@ -1,1 +1,0 @@
-Dashboard: http://docker.local:8888
