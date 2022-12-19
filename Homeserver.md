@@ -99,3 +99,4 @@ https://nginx-proxy-manager.louis45.de http://192.168.178.188:81
 - Jellyseerr: https://jellyseerr.louis45.de
 - Bazarr: http://192.168.178.188:6767
 - Tdarr: http://192.168.178.188:8265
+- Readarr: http://192.168.178.188:8787
