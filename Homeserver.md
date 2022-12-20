@@ -100,3 +100,8 @@ https://nginx-proxy-manager.louis45.de http://192.168.178.188:81
 - Bazarr: http://192.168.178.188:6767
 - Tdarr: http://192.168.178.188:8265
 - Readarr: http://192.168.178.188:8787
+# Octoprint
+http://192.168.178.188:380
+```
+docker run -d -v /mnt/raid1/docker/volumes/octoprint:/octoprint --device /dev/ttyUSB0:/dev/ttyUSB0 -p 380:80 --name octoprint octoprint/octoprint
+```
