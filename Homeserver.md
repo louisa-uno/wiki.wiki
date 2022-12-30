@@ -107,3 +107,5 @@ docker run -d -v /mnt/raid1/docker/volumes/octoprint:/octoprint --device /dev/tt
 ```
 # [n8n](https://github.com/Luois45/wiki/blob/main/n8n.yml)
 http://192.168.178.188:5678
+# [GitLab](https://github.com/Luois45/wiki/blob/main/gitlab.yml)
+http://192.168.178.188:380
