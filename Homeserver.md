@@ -105,3 +105,5 @@ http://192.168.178.188:380
 ```
 docker run -d -v /mnt/raid1/docker/volumes/octoprint:/octoprint --device /dev/ttyUSB0:/dev/ttyUSB0 -p 380:80 --name octoprint octoprint/octoprint
 ```
+# [n8n](https://github.com/Luois45/wiki/blob/main/n8n.yml)
+http://192.168.178.188:5678
