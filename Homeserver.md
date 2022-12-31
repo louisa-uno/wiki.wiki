@@ -103,7 +103,7 @@ https://nginx-proxy-manager.louis45.de http://192.168.178.188:81
 # Octoprint
 http://192.168.178.188:580
 ```
-docker run -d -v /mnt/raid1/docker/volumes/octoprint:/octoprint --device /dev/ttyUSB0:/dev/ttyUSB0 -p 580:80 --name octoprint octoprint/octoprint
+docker run -d -v /mnt/raid1/docker/volumes/octoprint:/octoprint --device /dev/ttyUSB0:/dev/ttyUSB0 --device /dev/video0:/dev/video0 -e ENABLE_MJPG_STREAMER=true -p 580:80 --name octoprint --restart unless-stopped octoprint/octoprint
 ```
 # [n8n](https://github.com/Luois45/wiki/blob/main/n8n.yml)
 http://192.168.178.188:5678
