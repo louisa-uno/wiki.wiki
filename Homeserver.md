@@ -96,10 +96,11 @@ https://nginx-proxy-manager.louis45.de http://192.168.178.188:81
 - Radarr: http://192.168.178.188:7878
 - Jackett: http://192.168.178.188:9117
 - qBittorrent: http://192.168.178.188:8080
-- Jellyseerr: https://jellyseerr.louis45.de
+- Jellyseerr: https://jellyseerr.louis45.de http://192.168.178.188:5055
 - Bazarr: http://192.168.178.188:6767
 - Tdarr: http://192.168.178.188:8265
 - Readarr: http://192.168.178.188:8787
+- Plex: https://plex.louis45.de http://192.168.178.188:32400
 # Octoprint
 http://192.168.178.188:580
 ```
