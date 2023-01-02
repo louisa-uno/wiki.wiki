@@ -88,7 +88,7 @@ services:
 # [ESPHome](https://github.com/Luois45/wiki/blob/main/esphome.yml)
 http://192.168.178.188:6052
 # [Home Assistant](https://github.com/Luois45/wiki/blob/main/homeassistant.yml)
-http://192.168.178.188:8123
+https://homeassistant.louis45.de http://192.168.178.188:8123
 # [nginx-proxy-manager](https://github.com/Luois45/wiki/blob/main/nginx-proxy-manager.yml)
 https://nginx-proxy-manager.louis45.de http://192.168.178.188:81
 # [Torrents](https://github.com/Luois45/wiki/blob/main/torrents.yml)
