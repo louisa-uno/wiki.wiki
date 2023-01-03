@@ -110,3 +110,31 @@ docker run -d -v /mnt/raid1/docker/volumes/octoprint:/octoprint --device /dev/tt
 http://192.168.178.188:5678
 # [GitLab](https://github.com/Luois45/wiki/blob/main/gitlab.yml)
 http://192.168.178.188:380
+# [epicgames-freegames](https://github.com/Luois45/wiki/blob/main/epicgames-freegames.yml)
+https://epicgames-freegames.louis45.de http://192.168.178.188:3000
+
+/mnt/raid1/docker/volumes/selenoid-config/browsers.json
+```json
+{
+  "runOnStartup": true,
+  "cronSchedule": "0 * * * *",
+  "logLevel": "info",
+  "webPortalConfig": {
+    "baseUrl": "https://epicgames-freegames.louis45.de",
+  },
+  "accounts": [
+    {
+      "email": "!!!CENSORED!!!",
+      "password": "!!!CENSORED!!!",
+      "totp": "!!!CENSORED!!!"
+    },
+  ],
+  "notifiers": [
+    {
+      "type": "discord",
+      "webhookUrl": "!!!CENSORED!!!",
+      "mentionedUsers": ["!!!CENSORED!!!"],
+    },
+  ],
+}
+```
