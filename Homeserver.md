@@ -139,8 +139,6 @@ https://epicgames-freegames.louis45.de http://192.168.178.188:3000
 }
 ```
 # [mosquitto](https://github.com/Luois45/wiki/blob/main/mosquitto.yml)
-http://192.168.178.188:1883
-
 /mnt/raid1/docker/volumes/mosquitto-config/mosquitto.conf
 ```
 listener 1883
