@@ -138,3 +138,5 @@ https://epicgames-freegames.louis45.de http://192.168.178.188:3000
   ],
 }
 ```
+# [eclipse-mosquitto](https://github.com/Luois45/wiki/blob/main/eclipse-mosquitto.yml)
+http://192.168.178.188:1883
