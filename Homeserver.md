@@ -144,3 +144,8 @@ https://epicgames-freegames.louis45.de http://192.168.178.188:3000
 listener 1883
 allow_anonymous true
 ```
+# automatic-ripping-machine
+http://192.168.178.188:28080
+```
+docker run -d -p 28080:8080 -e ARM_UID=1000 -e ARM_GID=1000 -v /mnt/raid1/docker/volumes/arm-home:/home/arm -v /mnt/raid1/nextcloud/louis/files/Medien/Musik:/home/arm/Music -v /mnt/raid1/nextcloud/louis/files/Medien:/home/arm/media --device=/dev/sr0:/dev/sr0 --privileged --restart always --name arm-rippers automaticrippingmachine/automatic-ripping-machine:latest
+```
