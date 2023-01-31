@@ -154,3 +154,7 @@ http://192.168.178.188:3280
 ```
 docker run -d --device /dev/cdrom:/dev/cdrom -p 3280:3280 --restart unless-stopped --name cupholder luois45/cupholder
 ```
+# ripperstore-credits-bot
+```
+docker run -d --restart unless-stopped --name ripperstore-credits-bot ripperstore-credits-bot
+```
