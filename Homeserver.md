@@ -9,8 +9,6 @@ https://adguard.louis45.de https://192.168.178.188:2443 http://192.168.178.188:2
 https://bitwarden.louis45.de http://192.168.178.188:480
 # [Flame](https://github.com/Luois45/wiki/blob/main/flame.yml)
 https://flame.louis45.de http://192.168.178.188:5005
-# [Jellyfin](https://github.com/Luois45/wiki/blob/main/jellyfin.sh)
-https://jellyfin.louis45.de http://192.168.178.188:8096
 # [Uptime Kuma](https://github.com/Luois45/wiki/blob/main/uptime-kuma.yml)
 https://uptime-kuma.louis45.de http://192.168.178.188:3001
 # [Dash.](https://github.com/Luois45/wiki/blob/main/dashdot.yml)
@@ -86,6 +84,7 @@ https://nginx-proxy-manager.louis45.de http://192.168.178.188:81
 - Tdarr: http://192.168.178.188:8265
 - Readarr: http://192.168.178.188:8787
 - Plex: https://plex.louis45.de http://192.168.178.188:32400
+- https://jellyfin.louis45.de http://192.168.178.188:8096
 # Octoprint
 http://192.168.178.188:580
 ```
