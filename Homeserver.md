@@ -84,7 +84,7 @@ https://nginx-proxy-manager.louis45.de http://192.168.178.188:81
 - Tdarr: http://192.168.178.188:8265
 - Readarr: http://192.168.178.188:8787
 - Plex: https://plex.louis45.de http://192.168.178.188:32400
-- https://jellyfin.louis45.de http://192.168.178.188:8096
+- Jellyfin: https://jellyfin.louis45.de http://192.168.178.188:8096
 # Octoprint
 http://192.168.178.188:580
 ```
