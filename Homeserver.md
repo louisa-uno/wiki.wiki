@@ -143,3 +143,5 @@ docker run -d --device /dev/cdrom:/dev/cdrom -p 3280:3280 --restart unless-stopp
 ```
 docker run -d --restart unless-stopped --name ripperstore-credits-bot ripperstore-credits-bot
 ```
+# [gitea](https://github.com/Luois45/wiki/blob/main/gitea.yml)
+https://gitea.louis45.de http://192.168.178.188:3000
