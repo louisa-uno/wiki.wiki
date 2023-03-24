@@ -85,6 +85,7 @@ https://nginx-proxy-manager.louis45.de http://192.168.178.188:81
 - Readarr: http://192.168.178.188:8787
 - Plex: https://plex.louis45.de http://192.168.178.188:32400
 - Jellyfin: https://jellyfin.louis45.de http://192.168.178.188:8096
+- Kavita: http://192.168.178.188:5000
 # Octoprint
 http://192.168.178.188:580
 ```
