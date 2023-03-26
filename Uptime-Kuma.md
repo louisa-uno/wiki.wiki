@@ -1,1 +1,0 @@
-Dashboard: http://docker.local:3001/
