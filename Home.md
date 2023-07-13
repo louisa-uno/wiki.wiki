@@ -21,7 +21,8 @@ https://dozzle.louis45.de http://192.168.178.188:48080
 http://192.168.178.188:13307
 # [Selenoid UI](https://github.com/Luois45/wiki/blob/main/selenoid-ui.yml)
 http://192.168.178.188:4445
-/mnt/raid1/docker/volumes/selenoid-config/browsers.json
+
+/mnt/docker-volumes/selenoid-config/browsers.json
 ```json
 {
 	"firefox": {
