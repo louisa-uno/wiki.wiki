@@ -19,28 +19,8 @@ https://phpmyadmin.louis45.de http://192.168.178.188:58080
 https://dozzle.louis45.de http://192.168.178.188:48080
 # [DiscordShopBot](https://github.com/Luois45/wiki/blob/main/discordshopbot.yml)
 http://192.168.178.188:13307
-# Selenoid UI
+# [Selenoid UI](https://github.com/Luois45/wiki/blob/main/selenoid-ui.yml)
 http://192.168.178.188:4445
-```yaml
-version: '3.7'
-services:
-  selenoid:
-    image: aerokube/selenoid:latest-release
-    network_mode: bridge
-    ports:
-      - 4444:4444
-    volumes:
-      - /mnt/raid1/docker/volumes/selenoid-config:/etc/selenoid
-      - /var/run/docker.sock:/var/run/docker.sock
-  selenoid-ui:
-    image: aerokube/selenoid-ui:latest-release
-    network_mode: bridge
-    links:
-      - selenoid
-    ports:
-      - 4445:8080
-    command: ["--selenoid-uri", "http://selenoid:4444"]
-```
 /mnt/raid1/docker/volumes/selenoid-config/browsers.json
 ```json
 {
