@@ -149,3 +149,5 @@ https://gitea.louis45.de http://192.168.178.188:3000
 http://192.168.178.188:63000
 # [nextcloud](https://github.com/Luois45/wiki/blob/main/nextcloud.yml)
 https://nextcloud.louis45.de http://192.168.178.188:980
+# [twitchautomator](https://github.com/Luois45/wiki/blob/main/twitchautomator.yml)
+http://192.168.178.188:8082
