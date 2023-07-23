@@ -128,5 +128,7 @@ docker run -d --restart unless-stopped --name ripperstore-credits-bot ripperstor
 https://gitea.louis45.de http://192.168.178.188:3000
 # [whats-up-docker](https://github.com/Luois45/wiki/blob/main/whats-up-docker.yml)
 http://192.168.178.188:63000
-# [nextcloud](https://github.com/Luois45/wiki/blob/main/nextcloud.yml)
+# [Nextcloud](https://github.com/Luois45/wiki/blob/main/nextcloud.yml)
 https://nextcloud.louis45.de http://192.168.178.188:980
+# [ArchiSteamFarm](https://github.com/Luois45/wiki/blob/main/archisteamfarm.yml)
+http://192.168.178.188:21242
