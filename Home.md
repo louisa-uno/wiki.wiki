@@ -132,3 +132,5 @@ http://192.168.178.188:63000
 https://nextcloud.louis45.de http://192.168.178.188:980
 # [ArchiSteamFarm](https://github.com/Luois45/wiki/blob/main/archisteamfarm.yml)
 http://192.168.178.188:21242
+# [openspeedtest](https://github.com/Luois45/wiki/blob/main/openspeedtest.yml)
+https://openspeedtest.louis45.de http://192.168.178.188:3039
