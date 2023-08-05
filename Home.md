@@ -4,7 +4,7 @@ https://portainer.louis45.de http://192.168.178.188:9000
 docker run -d -p 9000:9000 -p 9443:9443 --name portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ee:latest
 ```
 # [Adguard Home](https://github.com/Luois45/wiki/blob/main/adguardhome.yml)
-https://192.168.178.188:2443 http://192.168.178.188:280
+https://adguard.louis45.de https://192.168.178.188:2443 http://192.168.178.188:280
 # [Bitwarden/Vaultwarden](https://github.com/Luois45/wiki/blob/main/bitwarden.yml)
 https://bitwarden.louis45.de http://192.168.178.188:480
 # [Flame](https://github.com/Luois45/wiki/blob/main/flame.yml)
