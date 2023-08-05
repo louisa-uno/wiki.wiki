@@ -134,3 +134,5 @@ https://nextcloud.louis45.de http://192.168.178.188:980
 http://192.168.178.188:21242
 # [openspeedtest](https://github.com/Luois45/wiki/blob/main/openspeedtest.yml)
 https://openspeedtest.louis45.de http://192.168.178.188:3039
+# [roundcube](https://github.com/Luois45/wiki/blob/main/roundcube.yml)
+https://roundcube.louis45.de/ http://192.168.178.188:9001
