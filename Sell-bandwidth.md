@@ -8,6 +8,7 @@ All $/GB are based on a Munich residential IP address
 * [EarnApp](https://earnapp.com/dashboard) 4.2$/13GB
 * [Income Spider](https://income.spider.dev/dashboard)
 * [Proxyrack](https://peer.proxyrack.com/dashboard)
+* [Repocket](https://app.repocket.co/)
 
 ## Bad ones
 * [Nanowire](https://nanowire.com/)
