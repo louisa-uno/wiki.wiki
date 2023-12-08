@@ -138,5 +138,5 @@ https://openspeedtest.louis45.de http://192.168.178.188:3039
 https://roundcube.louis45.de http://192.168.178.188:9001
 # [ChangeDetection.io](https://github.com/Luois45/wiki/blob/main/changedetection.yml)
 http://192.168.178.188:5096
-# [Restreamer](https://github.com/datarhei/restreamer)
+# [https://github.com/Luois45/wiki/blob/main/restreamer.yml](https://github.com/datarhei/restreamer)
 https://restreamer.louis45.de http://192.168.178.188:7080
