@@ -141,4 +141,4 @@ http://192.168.178.188:5096
 # [Restreamer](https://github.com/Luois45/wiki/blob/main/restreamer.yml)
 https://restreamer.louis45.de http://192.168.178.188:7080
 # [HomeAssistant](https://github.com/Luois45/wiki/blob/main/homeassistant.yml)
-http://192.168.178.188:
+http://192.168.178.188:8123
