@@ -142,3 +142,6 @@ https://changedetection.louis45.de http://192.168.178.188:5096
 https://restreamer.louis45.de http://192.168.178.188:7080
 # [HomeAssistant](https://github.com/Luois45/wiki/blob/main/homeassistant.yml)
 http://192.168.178.188:8123
+# HP ProCurve 2810 24G
+[Quick Install Guide](http://ftp.hp.com/pub/networking/software/2810-QIG-June2006-59913844.pdf)
+[Management and Configuration Guide](https://users.cs.fiu.edu/~mrobi002/HardwareLab/Switches/downloads/2810-ManualMgmtCfg-July2007-59914732.pdf)
