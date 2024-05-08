@@ -132,7 +132,7 @@ https://gitea.louis45.de http://docker.local:3000
 http://docker.local:63000
 # [Nextcloud](https://github.com/Luois45/wiki/blob/main/nextcloud.yml)
 https://nextcloud.louis45.de http://docker.local:980
-# [ArchiSteamFarm](https://github.com/Luois45/wiki/blob/main/archisteamfarm.yml)
+# [ArchiSteamFarm](https://github.com/Luois45/claim-free-steam-packages/blob/main/docker-compose.yml)
 http://docker.local:21242
 # [openspeedtest](https://github.com/Luois45/wiki/blob/main/openspeedtest.yml)
 https://openspeedtest.louis45.de http://docker.local:3039
