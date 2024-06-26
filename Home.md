@@ -54,7 +54,7 @@ http://docker.local:4445
 # [ESPHome](https://github.com/Luois45/wiki/blob/main/esphome.yml)
 http://docker.local:6052
 # [Home Assistant](https://github.com/Luois45/wiki/blob/main/homeassistant.yml)
-https://homeassistant.louis45.de http://192.168.178.189:8123
+https://homeassistant.louis45.de http://docker.local:8123
 # [nginx-proxy-manager](https://github.com/Luois45/wiki/blob/main/nginx-proxy-manager.yml)
 https://nginx-proxy-manager.louis45.de http://docker.local:81
 # [Torrents](https://github.com/Luois45/wiki/blob/main/torrents.yml)
