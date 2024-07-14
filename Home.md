@@ -145,3 +145,4 @@ https://restreamer.louis45.de http://docker.local:7080
 # [HomeAssistant](https://github.com/Luois45/wiki/blob/main/homeassistant.yml)
 http://docker.local:8123
 # [Cloudflared](https://github.com/Luois45/wiki/blob/main/cloudflared.yml)
+# [Watchtower](https://github.com/Luois45/wiki/blob/main/watchtower.yml)
