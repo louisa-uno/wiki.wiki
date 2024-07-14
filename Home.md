@@ -144,6 +144,4 @@ https://changedetection.louis45.de http://docker.local:5096
 https://restreamer.louis45.de http://docker.local:7080
 # [HomeAssistant](https://github.com/Luois45/wiki/blob/main/homeassistant.yml)
 http://docker.local:8123
-# HP ProCurve 2810 24G
-[Quick Install Guide](http://ftp.hp.com/pub/networking/software/2810-QIG-June2006-59913844.pdf)
-[Management and Configuration Guide](https://users.cs.fiu.edu/~mrobi002/HardwareLab/Switches/downloads/2810-ManualMgmtCfg-July2007-59914732.pdf)
+# [Cloudflared](https://github.com/Luois45/wiki/blob/main/cloudflared.yml)
