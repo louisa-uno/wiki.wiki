@@ -1,7 +1,7 @@
 [PC-Louis Geizhals](https://geizhals.de/wishlists/2829123)
 
 # Portainer
-https://portainer.louis45.de http://docker.local:9000
+https://portainer.louis45.de http://docker.local:9000 http://192.168.1.188:9000
 ```
 docker run -d -p 9000:9000 -p 9443:9443 --name portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ee:latest
 ```
