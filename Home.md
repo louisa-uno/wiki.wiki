@@ -11,8 +11,6 @@ https://adguard.louis45.de https://192.168.1.188:2443 http://docker.local:280
 https://bitwarden.louis45.de http://docker.local:480
 # [Flame](https://github.com/Luois45/wiki/blob/main/flame.yml)
 https://flame.louis45.de http://docker.local:5005
-# [Uptime Kuma](https://github.com/Luois45/wiki/blob/main/uptime-kuma.yml)
-https://uptime-kuma.louis45.de http://docker.local:3001
 # [Dash.](https://github.com/Luois45/wiki/blob/main/dashdot.yml)
 https://dashdot.louis45.de http://docker.local:3301
 # [VRC-Avatars](https://github.com/Luois45/wiki/blob/main/vrc-avatars.yml)
