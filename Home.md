@@ -66,7 +66,6 @@ https://nginx-proxy-manager.louis45.de http://docker.local:81
 - Bazarr: http://docker.local:6767
 - Tdarr: http://docker.local:8265
 - Readarr: http://docker.local:8787
-- Plex: https://plex.louis45.de http://docker.local:32400
 - Jellyfin: https://jellyfin.louis45.de http://docker.local:8096
 - Kavita: http://docker.local:5000
 # Octoprint
