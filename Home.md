@@ -10,7 +10,7 @@ https://adguard.louis45.de https://192.168.1.188:2443 http://docker.local:280
 # [Bitwarden/Vaultwarden](https://github.com/Luois45/wiki/blob/main/bitwarden.yml)
 https://bitwarden.louis45.de http://docker.local:480
 # [Flame](https://github.com/Luois45/wiki/blob/main/flame.yml)
-https://flame.louis45.de http://docker.local:5005
+https://flame.louisa.uno http://docker.local:5005
 # [Dash.](https://github.com/Luois45/wiki/blob/main/dashdot.yml)
 https://dashdot.louis45.de http://docker.local:3301
 # [VRC-Avatars](https://github.com/Luois45/wiki/blob/main/vrc-avatars.yml)
