@@ -3,7 +3,7 @@
 # Portainer
 https://portainer.louis45.de https://docker.local:9443 https://192.168.1.188:9443
 ```
-docker run -d -p 9000:9000 -p 9443:9443 --name portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ee:latest
+docker run -d -p 9443:9443 --name portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ee:latest
 ```
 # [Adguard Home](https://github.com/Luois45/wiki/blob/main/adguardhome.yml)
 https://adguard.louis45.de https://192.168.1.188:2443 http://docker.local:280
