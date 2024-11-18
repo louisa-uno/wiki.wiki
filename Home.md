@@ -137,8 +137,6 @@ https://openspeedtest.louis45.de http://docker.local:3039
 https://roundcube.louis45.de http://docker.local:9001
 # [ChangeDetection.io](https://github.com/Luois45/wiki/blob/main/changedetection.yml)
 https://changedetection.louis45.de http://docker.local:5096
-# [Restreamer](https://github.com/Luois45/wiki/blob/main/restreamer.yml)
-https://restreamer.louis45.de http://docker.local:7080
 # [HomeAssistant](https://github.com/Luois45/wiki/blob/main/homeassistant.yml)
 http://docker.local:8123
 # [Cloudflared](https://github.com/Luois45/wiki/blob/main/cloudflared.yml)
