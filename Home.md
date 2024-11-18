@@ -7,8 +7,8 @@ docker run -d -p 9443:9443 --name portainer --restart=always -v /var/run/docker.
 ```
 # [Adguard Home](https://github.com/Luois45/wiki/blob/main/adguardhome.yml)
 https://adguard.louis45.de https://192.168.1.188:2443 http://docker.local:280
-# [Bitwarden/Vaultwarden](https://github.com/Luois45/wiki/blob/main/bitwarden.yml)
-https://bitwarden.louis45.de http://docker.local:480
+# [Vaultwarden](https://github.com/Luois45/wiki/blob/main/bitwarden.yml)
+https://vaultwarden.louisa.uno http://docker.local:480
 # [Flame](https://github.com/Luois45/wiki/blob/main/flame.yml)
 https://flame.louisa.uno http://docker.local:5005
 # [Dash.](https://github.com/Luois45/wiki/blob/main/dashdot.yml)
