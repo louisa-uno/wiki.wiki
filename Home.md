@@ -133,8 +133,6 @@ https://nextcloud.louis45.de http://docker.local:980
 http://docker.local:21242
 # [openspeedtest](https://github.com/Luois45/wiki/blob/main/openspeedtest.yml)
 https://openspeedtest.louis45.de http://docker.local:3039
-# [roundcube](https://github.com/Luois45/wiki/blob/main/roundcube.yml)
-https://roundcube.louis45.de http://docker.local:9001
 # [ChangeDetection.io](https://github.com/Luois45/wiki/blob/main/changedetection.yml)
 https://changedetection.louis45.de http://docker.local:5096
 # [HomeAssistant](https://github.com/Luois45/wiki/blob/main/homeassistant.yml)
