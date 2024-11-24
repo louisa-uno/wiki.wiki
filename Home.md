@@ -127,13 +127,10 @@ https://nextcloud.louis45.de http://docker.local:980
 http://docker.local:21242
 
 ## [openspeedtest](https://github.com/louisa-uno/wiki/blob/main/openspeedtest.yml)
-https://openspeedtest.louis45.de http://docker.local:3039
+https://openspeedtest.louisa.uno
 
 ## [ChangeDetection.io](https://github.com/louisa-uno/wiki/blob/main/changedetection.yml)
-https://changedetection.louis45.de http://docker.local:5096
-
-## [HomeAssistant](https://github.com/louisa-uno/wiki/blob/main/homeassistant.yml)
-http://docker.local:8123
+https://changedetection.louisa.uno
 
 ## [Cloudflared](https://github.com/louisa-uno/wiki/blob/main/cloudflared.yml)
 
