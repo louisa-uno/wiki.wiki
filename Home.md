@@ -15,7 +15,7 @@ https://pw.louisa.uno
 https://flame.louisa.uno
 
 # [Dash.](https://github.com/louisa-uno/wiki/blob/main/dashdot.yml)
-https://dashdot.louis45.de http://docker.local:3301
+https://dashdot.louisa.uno
 
 # [VRC-Avatars](https://github.com/louisa-uno/wiki/blob/main/vrc-avatars.yml)
 https://phpmyadmin.louis45.de http://docker.local:58080
