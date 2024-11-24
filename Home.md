@@ -5,18 +5,24 @@ https://portainer.louis45.de https://docker.local:9443 https://192.168.1.188:944
 ```
 docker run -d -p 9443:9443 --name portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ee:latest
 ```
-# [Adguard Home](https://github.com/louisa-uno/wiki/blob/main/adguardhome.yml)
-https://adguard.louis45.de https://192.168.1.188:2443 http://docker.local:280
+# [dns - Adguard Home](https://github.com/louisa-uno/wiki/blob/main/adguardhome.yml)
+https://dns.louisa.uno http://docker.local:2443 https://192.168.1.188:2443
+
 # [Vaultwarden](https://github.com/louisa-uno/wiki/blob/main/bitwarden.yml)
 https://vaultwarden.louisa.uno http://docker.local:480
+
 # [Flame](https://github.com/louisa-uno/wiki/blob/main/flame.yml)
 https://flame.louisa.uno http://docker.local:5005
+
 # [Dash.](https://github.com/louisa-uno/wiki/blob/main/dashdot.yml)
 https://dashdot.louis45.de http://docker.local:3301
+
 # [VRC-Avatars](https://github.com/louisa-uno/wiki/blob/main/vrc-avatars.yml)
 https://phpmyadmin.louis45.de http://docker.local:58080
+
 # [Dozzle](https://github.com/louisa-uno/wiki/blob/main/dozzle.yml)
 https://dozzle.louis45.de http://docker.local:48080
+
 # [DiscordShopBot](https://github.com/louisa-uno/wiki/blob/main/discordshopbot.yml)
 http://docker.local:13307
 # [Selenoid UI](https://github.com/louisa-uno/wiki/blob/main/selenoid-ui.yml)
