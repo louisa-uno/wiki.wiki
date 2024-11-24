@@ -1,7 +1,7 @@
 [PC-Louis Geizhals](https://geizhals.de/wishlists/2829123)
 
 ## Portainer
-https://portainer.louis45.de https://docker.local:9443 https://192.168.1.188:9443
+https://portainer.louisa.uno https://docker.local:9443 https://192.168.1.188:9443
 ```
 docker run -d -p 9443:9443 --name portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ee:latest
 ```
@@ -16,9 +16,6 @@ https://flame.louisa.uno
 
 ## [Dash.](https://github.com/louisa-uno/wiki/blob/main/dashdot.yml)
 https://dashdot.louisa.uno
-
-## [VRC-Avatars](https://github.com/louisa-uno/wiki/blob/main/vrc-avatars.yml)
-https://phpmyadmin.louis45.de http://docker.local:58080
 
 ## [Dozzle](https://github.com/louisa-uno/wiki/blob/main/dozzle.yml)
 https://dozzle.louisa.uno/
