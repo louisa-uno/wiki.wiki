@@ -1,29 +1,29 @@
 [PC-Louis Geizhals](https://geizhals.de/wishlists/2829123)
 
-# Portainer
+## Portainer
 https://portainer.louis45.de https://docker.local:9443 https://192.168.1.188:9443
 ```
 docker run -d -p 9443:9443 --name portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ee:latest
 ```
-# [Adguard Home](https://github.com/louisa-uno/wiki/blob/main/adguardhome.yml)
+## [Adguard Home](https://github.com/louisa-uno/wiki/blob/main/adguardhome.yml)
 https://dns.louisa.uno http://docker.local:2443 https://192.168.1.188:2443
 
-# [Bitwarden](https://github.com/louisa-uno/wiki/blob/main/bitwarden.yml)
+## [Bitwarden](https://github.com/louisa-uno/wiki/blob/main/bitwarden.yml)
 https://pw.louisa.uno
 
-# [Flame](https://github.com/louisa-uno/wiki/blob/main/flame.yml)
+## [Flame](https://github.com/louisa-uno/wiki/blob/main/flame.yml)
 https://flame.louisa.uno
 
-# [Dash.](https://github.com/louisa-uno/wiki/blob/main/dashdot.yml)
+## [Dash.](https://github.com/louisa-uno/wiki/blob/main/dashdot.yml)
 https://dashdot.louisa.uno
 
-# [VRC-Avatars](https://github.com/louisa-uno/wiki/blob/main/vrc-avatars.yml)
+## [VRC-Avatars](https://github.com/louisa-uno/wiki/blob/main/vrc-avatars.yml)
 https://phpmyadmin.louis45.de http://docker.local:58080
 
-# [Dozzle](https://github.com/louisa-uno/wiki/blob/main/dozzle.yml)
+## [Dozzle](https://github.com/louisa-uno/wiki/blob/main/dozzle.yml)
 https://dozzle.louisa.uno/
 
-# [Selenoid UI](https://github.com/louisa-uno/wiki/blob/main/selenoid-ui.yml)
+## [Selenoid UI](https://github.com/louisa-uno/wiki/blob/main/selenoid-ui.yml)
 http://docker.local:4445
 
 /mnt/docker-volumes/selenoid-config/browsers.json
@@ -52,14 +52,14 @@ http://docker.local:4445
 	}
 }
 ```
-# [Webshare-Proxy-IP-Updater](https://github.com/louisa-uno/wiki/blob/main/webshare-proxy-ip-updater.yml)
-# [ESPHome](https://github.com/louisa-uno/wiki/blob/main/esphome.yml)
+## [Webshare-Proxy-IP-Updater](https://github.com/louisa-uno/wiki/blob/main/webshare-proxy-ip-updater.yml)
+## [ESPHome](https://github.com/louisa-uno/wiki/blob/main/esphome.yml)
 http://docker.local:6052
-# [Home Assistant](https://github.com/louisa-uno/wiki/blob/main/homeassistant.yml)
+## [Home Assistant](https://github.com/louisa-uno/wiki/blob/main/homeassistant.yml)
 https://homeassistant.louis45.de http://docker.local:8123
-# [nginx-proxy-manager](https://github.com/louisa-uno/wiki/blob/main/nginx-proxy-manager.yml)
+## [nginx-proxy-manager](https://github.com/louisa-uno/wiki/blob/main/nginx-proxy-manager.yml)
 https://nginx-proxy-manager.louis45.de http://docker.local:81
-# [Torrents](https://github.com/louisa-uno/wiki/blob/main/torrents.yml)
+## [Torrents](https://github.com/louisa-uno/wiki/blob/main/torrents.yml)
 - Sonarr: http://docker.local:8989
 - Radarr: http://docker.local:7878
 - Jackett: http://docker.local:9117
@@ -70,16 +70,16 @@ https://nginx-proxy-manager.louis45.de http://docker.local:81
 - Readarr: http://docker.local:8787
 - Jellyfin: https://jellyfin.louis45.de http://docker.local:8096
 - Kavita: http://docker.local:5000
-# Octoprint
+## Octoprint
 http://docker.local:580
 ```
 docker run -d -v /mnt/raid1/docker-volumes/octoprint:/octoprint --device /dev/ttyUSB0:/dev/ttyUSB0 --device /dev/video0:/dev/video0 -e ENABLE_MJPG_STREAMER=true -p 580:80 --name octoprint --restart unless-stopped octoprint/octoprint
 ```
-# [n8n](https://github.com/louisa-uno/wiki/blob/main/n8n.yml)
+## [n8n](https://github.com/louisa-uno/wiki/blob/main/n8n.yml)
 http://docker.local:5678
-# [GitLab](https://github.com/louisa-uno/wiki/blob/main/gitlab.yml)
+## [GitLab](https://github.com/louisa-uno/wiki/blob/main/gitlab.yml)
 http://docker.local:380
-# [epicgames-freegames](https://github.com/louisa-uno/wiki/blob/main/epicgames-freegames.yml)
+## [epicgames-freegames](https://github.com/louisa-uno/wiki/blob/main/epicgames-freegames.yml)
 https://epicgames-freegames.louis45.de http://docker.local:3030
 
 /mnt/raid1/docker/volumes/selenoid-config/browsers.json
@@ -107,39 +107,39 @@ https://epicgames-freegames.louis45.de http://docker.local:3030
   ],
 }
 ```
-# [mosquitto](https://github.com/louisa-uno/wiki/blob/main/mosquitto.yml)
+## [mosquitto](https://github.com/louisa-uno/wiki/blob/main/mosquitto.yml)
 /mnt/raid1/docker/volumes/mosquitto-config/mosquitto.conf
 ```
 listener 1883
 allow_anonymous true
 ```
-# docker-ripper
+## docker-ripper
 http://docker.local:28080
 ```
 docker run -d --name="Ripper" -v /mnt/raid1/docker/volumes/docker-ripper-config:/config -v /mnt/raid1/nextcloud/louis/files/Medien/Filme-dvd-ripper:/out:rw -p 28080:9090 --device=/dev/sr0:/dev/sr0 --device=/dev/sg2:/dev/sg0 --privileged rix1337/docker-ripper:manual-latest
 ```
-# cupholder
+## cupholder
 http://docker.local:3280
 ```
 docker run -d --device /dev/cdrom:/dev/cdrom -p 3280:3280 --restart unless-stopped --name cupholder luois45/cupholder
 ```
-# ripperstore-credits-bot
+## ripperstore-credits-bot
 ```
 docker run -d --restart unless-stopped --name ripperstore-credits-bot ripperstore-credits-bot
 ```
-# [gitea](https://github.com/louisa-uno/wiki/blob/main/gitea.yml)
+## [gitea](https://github.com/louisa-uno/wiki/blob/main/gitea.yml)
 https://gitea.louis45.de http://docker.local:3000
-# [whats-up-docker](https://github.com/louisa-uno/wiki/blob/main/whats-up-docker.yml)
+## [whats-up-docker](https://github.com/louisa-uno/wiki/blob/main/whats-up-docker.yml)
 http://docker.local:63000
-# [Nextcloud](https://github.com/louisa-uno/wiki/blob/main/nextcloud.yml)
+## [Nextcloud](https://github.com/louisa-uno/wiki/blob/main/nextcloud.yml)
 https://nextcloud.louis45.de http://docker.local:980
-# [ArchiSteamFarm](https://github.com/louisa-uno/claim-free-steam-packages/blob/main/docker-compose.yml)
+## [ArchiSteamFarm](https://github.com/louisa-uno/claim-free-steam-packages/blob/main/docker-compose.yml)
 http://docker.local:21242
-# [openspeedtest](https://github.com/louisa-uno/wiki/blob/main/openspeedtest.yml)
+## [openspeedtest](https://github.com/louisa-uno/wiki/blob/main/openspeedtest.yml)
 https://openspeedtest.louis45.de http://docker.local:3039
-# [ChangeDetection.io](https://github.com/louisa-uno/wiki/blob/main/changedetection.yml)
+## [ChangeDetection.io](https://github.com/louisa-uno/wiki/blob/main/changedetection.yml)
 https://changedetection.louis45.de http://docker.local:5096
-# [HomeAssistant](https://github.com/louisa-uno/wiki/blob/main/homeassistant.yml)
+## [HomeAssistant](https://github.com/louisa-uno/wiki/blob/main/homeassistant.yml)
 http://docker.local:8123
-# [Cloudflared](https://github.com/louisa-uno/wiki/blob/main/cloudflared.yml)
-# [Watchtower](https://github.com/louisa-uno/wiki/blob/main/watchtower.yml)
+## [Cloudflared](https://github.com/louisa-uno/wiki/blob/main/cloudflared.yml)
+## [Watchtower](https://github.com/louisa-uno/wiki/blob/main/watchtower.yml)
