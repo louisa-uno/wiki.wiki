@@ -72,37 +72,6 @@ https://home.louisa.uno http://docker.local:8123
 ## [n8n](https://github.com/louisa-uno/wiki/blob/main/n8n.yml)
 http://docker.local:5678
 
-/mnt/raid1/docker/volumes/selenoid-config/browsers.json
-```json
-{
-  "runOnStartup": true,
-  "cronSchedule": "0 * * * *",
-  "logLevel": "info",
-  "webPortalConfig": {
-    "baseUrl": "https://epicgames-freegames.louis45.de",
-  },
-  "accounts": [
-    {
-      "email": "!!!CENSORED!!!",
-      "password": "!!!CENSORED!!!",
-      "totp": "!!!CENSORED!!!"
-    },
-  ],
-  "notifiers": [
-    {
-      "type": "discord",
-      "webhookUrl": "!!!CENSORED!!!",
-      "mentionedUsers": ["!!!CENSORED!!!"],
-    },
-  ],
-}
-```
-## [mosquitto](https://github.com/louisa-uno/wiki/blob/main/mosquitto.yml)
-/mnt/raid1/docker/volumes/mosquitto-config/mosquitto.conf
-```
-listener 1883
-allow_anonymous true
-```
 ## docker-ripper
 http://docker.local:28080
 ```
