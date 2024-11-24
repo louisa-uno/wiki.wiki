@@ -69,11 +69,6 @@ https://home.louisa.uno http://docker.local:8123
 - Jellyfin: https://jellyfin.louisa.uno
 - Kavita: https://kavita.louisa.uno
 
-## Octoprint
-http://docker.local:580
-```
-docker run -d -v /mnt/raid1/docker-volumes/octoprint:/octoprint --device /dev/ttyUSB0:/dev/ttyUSB0 --device /dev/video0:/dev/video0 -e ENABLE_MJPG_STREAMER=true -p 580:80 --name octoprint --restart unless-stopped octoprint/octoprint
-```
 ## [n8n](https://github.com/louisa-uno/wiki/blob/main/n8n.yml)
 http://docker.local:5678
 
