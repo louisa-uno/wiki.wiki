@@ -12,7 +12,7 @@ https://dns.louisa.uno http://docker.local:2443 https://192.168.1.188:2443
 https://pw.louisa.uno
 
 # [Flame](https://github.com/louisa-uno/wiki/blob/main/flame.yml)
-https://flame.louisa.uno http://docker.local:5005
+https://flame.louisa.uno
 
 # [Dash.](https://github.com/louisa-uno/wiki/blob/main/dashdot.yml)
 https://dashdot.louis45.de http://docker.local:3301
