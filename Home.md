@@ -121,7 +121,7 @@ https://gitea.louisa.uno http://docker.local:3000
 http://docker.local:63000
 
 ## [Nextcloud](https://github.com/louisa-uno/wiki/blob/main/nextcloud.yml)
-https://cloud.louisa.uno http://docker.local:980
+https://cloud.louisa.uno
 
 ## [ArchiSteamFarm](https://github.com/louisa-uno/claim-free-steam-packages/blob/main/docker-compose.yml)
 http://docker.local:21242
