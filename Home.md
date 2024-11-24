@@ -21,7 +21,7 @@ https://dashdot.louisa.uno
 https://phpmyadmin.louis45.de http://docker.local:58080
 
 # [Dozzle](https://github.com/louisa-uno/wiki/blob/main/dozzle.yml)
-https://dozzle.louis45.de http://docker.local:48080
+https://dozzle.louisa.uno/
 
 # [DiscordShopBot](https://github.com/louisa-uno/wiki/blob/main/discordshopbot.yml)
 http://docker.local:13307
