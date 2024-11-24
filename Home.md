@@ -115,13 +115,13 @@ docker run -d --device /dev/cdrom:/dev/cdrom -p 3280:3280 --restart unless-stopp
 ```
 
 ## [gitea](https://github.com/louisa-uno/wiki/blob/main/gitea.yml)
-https://gitea.louis45.de http://docker.local:3000
+https://gitea.louisa.uno http://docker.local:3000
 
 ## [whats-up-docker](https://github.com/louisa-uno/wiki/blob/main/whats-up-docker.yml)
 http://docker.local:63000
 
 ## [Nextcloud](https://github.com/louisa-uno/wiki/blob/main/nextcloud.yml)
-https://nextcloud.louis45.de http://docker.local:980
+https://cloud.louisa.uno http://docker.local:980
 
 ## [ArchiSteamFarm](https://github.com/louisa-uno/claim-free-steam-packages/blob/main/docker-compose.yml)
 http://docker.local:21242
