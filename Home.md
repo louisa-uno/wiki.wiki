@@ -6,7 +6,7 @@ https://portainer.louis45.de https://docker.local:9443 https://192.168.1.188:944
 docker run -d -p 9443:9443 --name portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ee:latest
 ```
 ## [Adguard Home](https://github.com/louisa-uno/wiki/blob/main/adguardhome.yml)
-https://dns.louisa.uno http://docker.local:2443 https://192.168.1.188:2443
+https://dns.louisa.uno https://192.168.1.188:2443
 
 ## [Bitwarden](https://github.com/louisa-uno/wiki/blob/main/bitwarden.yml)
 https://pw.louisa.uno
@@ -53,23 +53,22 @@ http://docker.local:4445
 }
 ```
 ## [Webshare-Proxy-IP-Updater](https://github.com/louisa-uno/wiki/blob/main/webshare-proxy-ip-updater.yml)
-## [ESPHome](https://github.com/louisa-uno/wiki/blob/main/esphome.yml)
-http://docker.local:6052
+
 ## [Home Assistant](https://github.com/louisa-uno/wiki/blob/main/homeassistant.yml)
-https://homeassistant.louis45.de http://docker.local:8123
-## [nginx-proxy-manager](https://github.com/louisa-uno/wiki/blob/main/nginx-proxy-manager.yml)
-https://nginx-proxy-manager.louis45.de http://docker.local:81
+https://home.louisa.uno http://docker.local:8123
+
 ## [Torrents](https://github.com/louisa-uno/wiki/blob/main/torrents.yml)
-- Sonarr: http://docker.local:8989
-- Radarr: http://docker.local:7878
-- Jackett: http://docker.local:9117
-- qBittorrent: http://docker.local:8080
-- Jellyseerr: https://jellyseerr.louis45.de http://docker.local:5055
-- Bazarr: http://docker.local:6767
-- Tdarr: http://docker.local:8265
-- Readarr: http://docker.local:8787
-- Jellyfin: https://jellyfin.louis45.de http://docker.local:8096
-- Kavita: http://docker.local:5000
+- Sonarr: https://sonarr.louisa.uno
+- Radarr: https://radarr.louisa.uno
+- Jackett: https://jackett.louisa.uno
+- qBittorrent: https://qbittorrent.louisa.uno
+- Jellyseerr: https://jellyseerr.louisa.uno
+- Bazarr: https://bazarr.louisa.uno
+- Tdarr: https://tdarr.louisa.uno
+- Readarr: https://readarr.louisa.uno
+- Jellyfin: https://jellyfin.louisa.uno
+- Kavita: https://kavita.louisa.uno
+
 ## Octoprint
 http://docker.local:580
 ```
@@ -77,8 +76,10 @@ docker run -d -v /mnt/raid1/docker-volumes/octoprint:/octoprint --device /dev/tt
 ```
 ## [n8n](https://github.com/louisa-uno/wiki/blob/main/n8n.yml)
 http://docker.local:5678
+
 ## [GitLab](https://github.com/louisa-uno/wiki/blob/main/gitlab.yml)
 http://docker.local:380
+
 ## [epicgames-freegames](https://github.com/louisa-uno/wiki/blob/main/epicgames-freegames.yml)
 https://epicgames-freegames.louis45.de http://docker.local:3030
 
