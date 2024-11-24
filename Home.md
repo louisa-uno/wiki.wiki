@@ -77,12 +77,6 @@ docker run -d -v /mnt/raid1/docker-volumes/octoprint:/octoprint --device /dev/tt
 ## [n8n](https://github.com/louisa-uno/wiki/blob/main/n8n.yml)
 http://docker.local:5678
 
-## [GitLab](https://github.com/louisa-uno/wiki/blob/main/gitlab.yml)
-http://docker.local:380
-
-## [epicgames-freegames](https://github.com/louisa-uno/wiki/blob/main/epicgames-freegames.yml)
-https://epicgames-freegames.louis45.de http://docker.local:3030
-
 /mnt/raid1/docker/volumes/selenoid-config/browsers.json
 ```json
 {
