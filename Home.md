@@ -5,7 +5,7 @@ https://portainer.louis45.de https://docker.local:9443 https://192.168.1.188:944
 ```
 docker run -d -p 9443:9443 --name portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ee:latest
 ```
-# [dns - Adguard Home](https://github.com/louisa-uno/wiki/blob/main/adguardhome.yml)
+# [Adguard Home](https://github.com/louisa-uno/wiki/blob/main/adguardhome.yml)
 https://dns.louisa.uno http://docker.local:2443 https://192.168.1.188:2443
 
 # [Vaultwarden](https://github.com/louisa-uno/wiki/blob/main/bitwarden.yml)
