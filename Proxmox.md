@@ -41,10 +41,10 @@ https://portainer.louisa.uno https://docker.local:9443 https://192.168.1.188:944
 ```
 docker run -d -p 9443:9443 --name portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ee:latest
 ```
-### [Adguard Home](https://github.com/louisa-uno/wiki/blob/main/adguardhome.yml)
+### [dns - Adguard Home](https://github.com/louisa-uno/wiki/blob/main/adguardhome.yml)
 https://dns.louisa.uno https://192.168.1.188:2443
 
-### [Bitwarden](https://github.com/louisa-uno/wiki/blob/main/bitwarden.yml)
+### [pw - Bitwarden](https://github.com/louisa-uno/wiki/blob/main/bitwarden.yml)
 https://pw.louisa.uno
 
 ### [Flame](https://github.com/louisa-uno/wiki/blob/main/flame.yml)
@@ -122,7 +122,7 @@ https://gitea.louisa.uno http://docker.local:3000
 ### [whats-up-docker](https://github.com/louisa-uno/wiki/blob/main/whats-up-docker.yml)
 http://docker.local:63000
 
-### [Nextcloud](https://github.com/louisa-uno/wiki/blob/main/nextcloud.yml)
+### [cloud - Nextcloud](https://github.com/louisa-uno/wiki/blob/main/nextcloud.yml)
 https://cloud.louisa.uno
 
 ### [ArchiSteamFarm](https://github.com/louisa-uno/claim-free-steam-packages/blob/main/docker-compose.yml)
