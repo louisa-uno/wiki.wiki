@@ -2,6 +2,9 @@
 ## General
 https://192.168.1.187:8006
 
+## VMs
+- docker - 192.168.1.188
+
 ## ZFS RAID
 ### How to recreate
 Proxmox UI config:
@@ -30,6 +33,3 @@ zpool replace zpool_name old_disk new_disk
 ## zpool offline raid2 ata-ST4000VN006-3CW104_ZW62Y7P7-part1
 ## zpool replace raid2 /dev/disk/by-id/ata-ST4000VN006-3CW104_ZW62Y7P7-part1 /dev/disk/by-id/ata-ST4000VN008-2DR166_ZDHBJ41W
 ```
-
-# VMs
-- docker - 192.168.1.188
