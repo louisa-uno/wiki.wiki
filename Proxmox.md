@@ -1,9 +1,9 @@
 # General
 ip: 192.168.1.188
 
-# ZFS RAID
+## ZFS RAID
 
-## How to recreate
+### How to recreate
 Proxmox UI config:
 Name: raidz2
 Raid Level: RAIDZ2
@@ -16,20 +16,20 @@ zpool add raid2 log nvme0n1p2
 zpool add raid2 cache nvme0n1p1
 ```
 
-## How to read status & stats
+### How to read status & stats
 ```bash
 zpool status
-# reading iostats with refresh every 60s
+## reading iostats with refresh every 60s
 zpool iostat -v raid2 -n 60
 ```
 
-## How to replace disk
+### How to replace disk
 ```bash
 zpool offline zpool_name disk_name
 zpool replace zpool_name old_disk new_disk
-# Example:
-# zpool offline raid2 ata-ST4000VN006-3CW104_ZW62Y7P7-part1
-# zpool replace raid2 /dev/disk/by-id/ata-ST4000VN006-3CW104_ZW62Y7P7-part1 /dev/disk/by-id/ata-ST4000VN008-2DR166_ZDHBJ41W
+## Example:
+## zpool offline raid2 ata-ST4000VN006-3CW104_ZW62Y7P7-part1
+## zpool replace raid2 /dev/disk/by-id/ata-ST4000VN006-3CW104_ZW62Y7P7-part1 /dev/disk/by-id/ata-ST4000VN008-2DR166_ZDHBJ41W
 ```
 
 # Docker
