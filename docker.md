@@ -2,6 +2,8 @@
 192.168.1.188 docker.local
 
 ## Container
+- [torrents](https://github.com/louisa-uno/wiki/wiki/torrents)
+
 ### Portainer
 https://portainer.louisa.uno https://docker.local:9443 https://192.168.1.188:9443
 ```
@@ -55,18 +57,6 @@ http://docker.local:4445
 
 ### [Home Assistant](https://github.com/louisa-uno/wiki/blob/main/homeassistant.yml)
 https://home.louisa.uno http://docker.local:8123
-
-### [Torrents](https://github.com/louisa-uno/wiki/blob/main/torrents.yml)
-- Sonarr: https://sonarr.louisa.uno
-- Radarr: https://radarr.louisa.uno
-- Jackett: https://jackett.louisa.uno
-- qBittorrent: https://qbittorrent.louisa.uno
-- Jellyseerr: https://jellyseerr.louisa.uno
-- Bazarr: https://bazarr.louisa.uno
-- Tdarr: https://tdarr.louisa.uno
-- Readarr: https://readarr.louisa.uno
-- Jellyfin: https://jellyfin.louisa.uno
-- Kavita: https://kavita.louisa.uno
 
 ### [n8n](https://github.com/louisa-uno/wiki/blob/main/n8n.yml)
 http://docker.local:5678
