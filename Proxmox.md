@@ -1,15 +1,13 @@
-# General
-ip: 192.168.1.188
+# Host
+https://192.168.1.187:8006
 
 ## ZFS RAID
-
 ### How to recreate
 Proxmox UI config:
 Name: raidz2
 Raid Level: RAIDZ2
 Compression: on
 ashift: 12
-
 ```bash
 zfs set compression=lz4 raid2
 zpool add raid2 log nvme0n1p2
