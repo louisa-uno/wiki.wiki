@@ -1,4 +1,3 @@
-## torrents
 https://github.com/louisa-uno/wiki/blob/main/torrents.yml
 - Sonarr: https://sonarr.louisa.uno
 - Radarr: https://radarr.louisa.uno
