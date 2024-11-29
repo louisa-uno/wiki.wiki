@@ -13,8 +13,8 @@ Compression: on
 ashift: 12
 ```bash
 zfs set compression=lz4 raid2
-zpool add raid2 log nvme0n1p2
-zpool add raid2 cache nvme0n1p1
+zpool add raid2 log /dev/disk/by-id/nvme-eui.e8238fa6bf530001001b448b4a4345ad-part2
+zpool add raid2 cache /dev/disk/by-id/nvme-eui.e8238fa6bf530001001b448b4a4345ad-part1
 ```
 
 ### How to read status & stats
