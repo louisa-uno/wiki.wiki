@@ -3,6 +3,7 @@
 
 ## Container
 - [torrents](https://github.com/louisa-uno/wiki/wiki/torrents)
+- [claim‐free‐steam‐packages](https://github.com/louisa-uno/wiki/wiki/claim%E2%80%90free%E2%80%90steam%E2%80%90packages)
 
 ### Portainer
 https://portainer.louisa.uno https://docker.local:9443 https://192.168.1.188:9443
