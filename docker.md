@@ -83,7 +83,7 @@ http://docker.local:63000
 https://cloud.louisa.uno
 
 ### [ArchiSteamFarm](https://github.com/louisa-uno/claim-free-steam-packages/blob/main/docker-compose.yml)
-http://docker.local:21242
+https://asf.louisa.uno
 
 ### [openspeedtest](https://github.com/louisa-uno/wiki/blob/main/openspeedtest.yml)
 https://openspeedtest.louisa.uno
