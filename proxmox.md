@@ -8,7 +8,7 @@ https://192.168.1.187:8006
 ### How to recreate
 Proxmox UI config:
 
-Name: raidz3
+Name: raid3
 
 Raid Level: RAIDZ2
 
