@@ -12,7 +12,7 @@ Name: raid3
 
 Raid Level: RAIDZ2
 
-Compression: lz4
+Compression: on
 
 ashift: 12
 ```bash
