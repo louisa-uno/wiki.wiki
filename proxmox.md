@@ -7,12 +7,14 @@ https://192.168.1.187:8006
 ## ZFS RAID
 ### How to recreate
 Proxmox UI config:
-Name: raidz2
+Name: raidz3
+
 Raid Level: RAIDZ2
-Compression: on
+
+Compression: lz4
+
 ashift: 12
 ```bash
-zfs set compression=lz4 raid2
 zpool add raid2 log /dev/disk/by-id/nvme-eui.e8238fa6bf530001001b448b4a4345ad-part2
 zpool add raid2 cache /dev/disk/by-id/nvme-eui.e8238fa6bf530001001b448b4a4345ad-part1
 ```
