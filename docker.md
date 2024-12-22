@@ -60,7 +60,7 @@ http://docker.local:4445
 https://home.louisa.uno http://docker.local:8123
 
 ### [n8n](https://github.com/louisa-uno/wiki/blob/main/n8n.yml)
-http://docker.local:5678
+https://n8n.louisa.uno
 
 ### docker-ripper
 http://docker.local:28080
