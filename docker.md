@@ -2,16 +2,17 @@
 192.168.1.188 docker.local
 
 ## Container
-traefik-public (overlay) for traefik
-
-- [torrents](https://github.com/louisa-uno/wiki/wiki/torrents)
-- [claim‐free‐steam‐packages](https://github.com/louisa-uno/wiki/wiki/claim%E2%80%90free%E2%80%90steam%E2%80%90packages)
-
 ### Portainer
 https://portainer.louisa.uno https://docker.local:9443 https://192.168.1.188:9443
 ```
 docker run -d -p 9443:9443 --name portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ee:latest
 ```
+traefik-public (overlay) for traefik
+
+- [torrents](https://github.com/louisa-uno/wiki/wiki/torrents)
+- [claim‐free‐steam‐packages](https://github.com/louisa-uno/wiki/wiki/claim%E2%80%90free%E2%80%90steam%E2%80%90packages)
+
+
 ### [dns - Adguard Home](https://github.com/louisa-uno/wiki/blob/main/adguardhome.yml)
 https://dns.louisa.uno https://192.168.1.188:2443
 
