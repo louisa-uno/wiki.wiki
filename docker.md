@@ -7,6 +7,12 @@ https://portainer.louisa.uno https://docker.local:9443 https://192.168.1.188:944
 ```
 docker run -d -p 9443:9443 --name portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ee:latest
 ```
+
+### [Cloudflared](https://github.com/louisa-uno/wiki/blob/main/cloudflared.yml)
+
+### [Traefik](https://github.com/louisa-uno/wiki/blob/main/traefik.yml)
+https://traefik.louisa.uno https://192.168.1.188:81
+
 traefik-public (overlay) for traefik
 
 - [torrents](https://github.com/louisa-uno/wiki/wiki/torrents)
@@ -93,8 +99,6 @@ https://openspeedtest.louisa.uno
 
 ### [ChangeDetection.io](https://github.com/louisa-uno/wiki/blob/main/changedetection.yml)
 https://changedetection.louisa.uno
-
-### [Cloudflared](https://github.com/louisa-uno/wiki/blob/main/cloudflared.yml)
 
 ### [Watchtower](https://github.com/louisa-uno/wiki/blob/main/watchtower.yml)
 
