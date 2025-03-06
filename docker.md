@@ -11,9 +11,7 @@ docker run -d -p 9443:9443 --name portainer --restart=always -v /var/run/docker.
 ### [Cloudflared](https://github.com/louisa-uno/wiki/blob/main/cloudflared.yml)
 
 ### [Traefik](https://github.com/louisa-uno/wiki/blob/main/traefik.yml)
-https://traefik.louisa.uno https://192.168.1.188:81
-
-traefik-public (overlay) for traefik
+https://traefik.louisa.uno https://192.168.1.188:81 (Create the traefik-public overlay network manually)
 
 - [torrents](https://github.com/louisa-uno/wiki/wiki/torrents)
 - [claim‐free‐steam‐packages](https://github.com/louisa-uno/wiki/wiki/claim%E2%80%90free%E2%80%90steam%E2%80%90packages)
