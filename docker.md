@@ -2,6 +2,8 @@
 192.168.1.188 docker.local
 
 ## Container
+traefik-public (overlay) for traefik
+
 - [torrents](https://github.com/louisa-uno/wiki/wiki/torrents)
 - [claim‐free‐steam‐packages](https://github.com/louisa-uno/wiki/wiki/claim%E2%80%90free%E2%80%90steam%E2%80%90packages)
 
