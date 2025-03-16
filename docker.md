@@ -103,3 +103,5 @@ https://changedetection.louisa.uno
 ### [Watchtower](https://github.com/louisa-uno/wiki/blob/main/watchtower.yml)
 
 ### [Skinbaronbot](https://github.com/louisa-uno/SkinbaronBot_v2/blob/main/docker-compose.yml)
+
+### [VRChat-IP-Grabber](https://github.com/louisa-uno/VRChat-IP-Grabber/blob/main/docker-compose.yml)
