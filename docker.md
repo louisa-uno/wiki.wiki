@@ -4,7 +4,7 @@
 ## Container
 ### Portainer
 https://portainer.louisa.uno https://docker.local:9443 https://192.168.1.188:9443
-```
+```bash
 docker run -d -p 9443:9443 --name portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ee:latest
 ```
 
@@ -73,12 +73,12 @@ https://n8n.louisa.uno
 
 ### docker-ripper
 http://docker.local:28080
-```
+```bash
 docker run -d --name="Ripper" -v /mnt/raid1/docker/volumes/docker-ripper-config:/config -v /mnt/raid1/nextcloud/louis/files/Medien/Filme-dvd-ripper:/out:rw -p 28080:9090 --device=/dev/sr0:/dev/sr0 --device=/dev/sg2:/dev/sg0 --privileged rix1337/docker-ripper:manual-latest
 ```
 ### cupholder
 http://docker.local:3280
-```
+```bash
 docker run -d --device /dev/cdrom:/dev/cdrom -p 3280:3280 --restart unless-stopped --name cupholder luois45/cupholder
 ```
 
@@ -107,3 +107,9 @@ https://changedetection.louisa.uno
 ### [VRChat-IP-Grabber](https://github.com/louisa-uno/VRChat-IP-Grabber/blob/main/docker-compose.yml)
 
 ### [obsidian (Self-Hosted LiveSync)](https://github.com/louisa-uno/wiki/blob/main/obsidian.yml)
+```bash
+export hostname=localhost:5984
+export username=louisa
+export password=!!!CENSORED!!!
+curl -s https://raw.githubusercontent.com/vrtmrz/obsidian-livesync/main/utils/couchdb/couchdb-init.sh | bash
+```
