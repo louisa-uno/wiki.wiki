@@ -107,6 +107,7 @@ https://changedetection.louisa.uno
 ### [VRChat-IP-Grabber](https://github.com/louisa-uno/VRChat-IP-Grabber/blob/main/docker-compose.yml)
 
 ### [obsidian (Self-Hosted LiveSync)](https://github.com/louisa-uno/wiki/blob/main/obsidian.yml)
+For setup put container in host mode
 ```bash
 export hostname=localhost:5984
 export username=louisa
