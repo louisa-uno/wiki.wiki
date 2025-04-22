@@ -11,7 +11,7 @@ docker run -d -p 9443:9443 --name portainer --restart=always -v /var/run/docker.
 ### [Cloudflared](https://github.com/louisa-uno/wiki/blob/main/vcloudflared.yml)
 
 ### [Dash.](https://github.com/louisa-uno/wiki/blob/main/vdashdot.yml)
-https://vdashdot.louisa.uno
+https://vdash.louisa.uno
 
 ### [openspeedtest](https://github.com/louisa-uno/wiki/blob/main/vopenspeedtest.yml)
 https://vopenspeedtest.louisa.uno
