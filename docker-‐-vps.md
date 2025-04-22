@@ -16,7 +16,7 @@ https://flame.louisa.uno
 ### [Dash.](https://github.com/louisa-uno/wiki/blob/main/dashdot.yml)
 https://dashdot.louisa.uno
 
-### [openspeedtest](https://github.com/louisa-uno/wiki/blob/main/openspeedtest.yml)
+### [openspeedtest](https://github.com/louisa-uno/wiki/blob/main/vopenspeedtest.yml)
 https://openspeedtest.louisa.uno
 
 ### [obsidian (Self-Hosted LiveSync)](https://github.com/louisa-uno/wiki/blob/main/vobsidian.yml)
