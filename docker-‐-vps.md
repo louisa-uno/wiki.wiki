@@ -19,7 +19,7 @@ https://dashdot.louisa.uno
 ### [openspeedtest](https://github.com/louisa-uno/wiki/blob/main/openspeedtest.yml)
 https://openspeedtest.louisa.uno
 
-### [obsidian (Self-Hosted LiveSync)](https://github.com/louisa-uno/wiki/blob/main/obsidian.yml)
+### [obsidian (Self-Hosted LiveSync)](https://github.com/louisa-uno/wiki/blob/main/vobsidian.yml)
 For setup put container in host mode
 ```bash
 export hostname=localhost:5984
