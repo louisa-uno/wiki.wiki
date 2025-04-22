@@ -105,12 +105,3 @@ https://changedetection.louisa.uno
 ### [Skinbaronbot](https://github.com/louisa-uno/SkinbaronBot_v2/blob/main/docker-compose.yml)
 
 ### [VRChat-IP-Grabber](https://github.com/louisa-uno/VRChat-IP-Grabber/blob/main/docker-compose.yml)
-
-### [obsidian (Self-Hosted LiveSync)](https://github.com/louisa-uno/wiki/blob/main/obsidian.yml)
-For setup put container in host mode
-```bash
-export hostname=localhost:5984
-export username=louisa
-export password=!!!CENSORED!!!
-curl -s https://raw.githubusercontent.com/vrtmrz/obsidian-livesync/main/utils/couchdb/couchdb-init.sh | bash
-```
