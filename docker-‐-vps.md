@@ -11,10 +11,10 @@ docker run -d -p 9443:9443 --name portainer --restart=always -v /var/run/docker.
 ### [Cloudflared](https://github.com/louisa-uno/wiki/blob/main/vcloudflared.yml)
 
 ### [Dash.](https://github.com/louisa-uno/wiki/blob/main/vdashdot.yml)
-https://dashdot.louisa.uno
+https://vdashdot.louisa.uno
 
 ### [openspeedtest](https://github.com/louisa-uno/wiki/blob/main/vopenspeedtest.yml)
-https://openspeedtest.louisa.uno
+https://vopenspeedtest.louisa.uno
 
 ### [obsidian (Self-Hosted LiveSync)](https://github.com/louisa-uno/wiki/blob/main/vobsidian.yml)
 For setup put container in host mode
