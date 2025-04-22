@@ -10,9 +10,6 @@ docker run -d -p 9443:9443 --name portainer --restart=always -v /var/run/docker.
 
 ### [Cloudflared](https://github.com/louisa-uno/wiki/blob/main/cloudflared.yml)
 
-### [Flame](https://github.com/louisa-uno/wiki/blob/main/flame.yml)
-https://flame.louisa.uno
-
 ### [Dash.](https://github.com/louisa-uno/wiki/blob/main/dashdot.yml)
 https://dashdot.louisa.uno
 
